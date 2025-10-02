@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Allgemeine Anatomie – Gelenklehre (Quiz)</title>
+<meta name="description" content="MC-Quiz zur Gelenklehre: Diarthrosen, Kapsel, Synovia, Freiheitsgrade, Arthrokinematik, Hilfseinrichtungen.">
+<style>
+  :root{--ink:#111827;--muted:#6b7280;--ok:#15803d;--err:#b91c1c;--card:#f7faff;--line:#e5e7eb}
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;margin:24px;color:var(--ink);background:#fff}
+  h1{font-size:1.35rem;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:14px 0;position:relative}
+  .q{font-weight:700;margin-bottom:10px}
+  .opt{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px}
+  .opt input{transform:scale(1.1);margin-top:3px}
+  .opt.mark.ok{outline:2px solid var(--ok);background:#ecfdf5}
+  .opt.mark.err{outline:2px solid var(--err);background:#fef2f2}
+  .meta{font-size:.9rem;color:var(--muted);margin-top:6px}
+  .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  button{cursor:pointer;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px}
+  button:hover{background:#f9fafb}
+  .result{margin-top:10px;font-weight:800}
+  .result.ok{color:var(--ok)} .result.err{color:var(--err)}
+  .explain{margin-top:6px;font-size:.95rem}
+  .footer{margin-top:22px;color:var(--muted);font-size:.9rem}
+  .badge{position:absolute;right:10px;top:10px;color:#93c5fd}
+</style>
+</head>
+<body>
+  <h1><b><i>Allgemeine Anatomie – Gelenklehre</i></b></h1>
+  <p class="sub">Mehrfachauswahl wo angegeben. Klicke „Alle auswerten“ für Score & Erklärungen.</p>
+
+  <!-- Q1 -->
+  <section class="card" data-mc>
+    <div class="badge">1</div>
+    <div class="q">Welche Aussagen zu <b>Diarthrosen (echten Gelenken)</b> treffen zu? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> Zwischen den Gelenkpartnern besteht ein <b>Gelenkspalt</b>.</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Gelenkflächen sind überwiegend mit <b>hyalinem Knorpel</b> überzogen.</label>
+    <label class="opt"><input type="checkbox"> Die <b>Membrana fibrosa</b> produziert die Synovia.</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Amphiarthrosen</b> sind echte Gelenke mit <b>geringer Beweglichkeit</b>.</label>
+    <label class="opt"><input type="checkbox"> <b>Synarthrosen</b> besitzen stets eine Gelenkkapsel.</label>
+    <div class="explain" hidden>
+      Richtig: Gelenkspalt; hyaliner Knorpel (Ausnahmen möglich, z.&nbsp;B. Faserknorpelanteile); Amphiarthrosen = straffe, wenig bewegliche echte Gelenke.  
+      Falsch: Synovia wird von der <b>Membrana synovialis</b> gebildet; Synarthrosen sind unechte Verbindungen ohne Gelenkspalt/Kapsel.
+    </div>
+  </section>
+
+  <!-- Q2 -->
+  <section class="card" data-mc>
+    <div class="badge">2</div>
+    <div class="q">Zur <b>Gelenkkapsel</b>: Welche Aussagen stimmen? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> Die <b>Membrana fibrosa</b> ist derbe Außenschicht und geht ins <b>Periost</b> über.</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Die <b>Membrana synovialis</b> kleidet die Innenseite aus und bildet Zotten/Plicae.</label>
+    <label class="opt"><input type="checkbox"> Die Membrana synovialis besteht überwiegend aus hyalinem Knorpel.</label>
+    <label class="opt"><input type="checkbox"> Die Membrana fibrosa ist gefäßreich und produziert Synovia.</label>
+    <div class="explain" hidden>
+      Richtig: Fibrosa = außen, derb, Übergang ins Periost; Synovialis = innen, bildet Zotten/Plicae und produziert Synovia.  
+      Falsch: Synovialis ist kein Knorpel; Fibrosa produziert keine Synovia.
+    </div>
+  </section>
+
+  <!-- Q3 -->
+  <section class="card" data-mc>
+    <div class="badge">3</div>
+    <div class="q"><b>Synarthrosen</b> – was sind korrekte Beispiele? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Syndesmose</b> (z.&nbsp;B. Membrana interossea zwischen Tibia/Fibula)</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Synchondrose</b> (z.&nbsp;B. Epiphysenfuge, Rippenknorpel an Sternum)</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Synostose</b> (z.&nbsp;B. verknöcherte Schädelnähte im Alter)</label>
+    <label class="opt"><input type="checkbox"> <b>Art. humeroulnaris</b></label>
+    <div class="explain" hidden>
+      Synarthrosen: bandhaft (Syndesmose), knorpelhaft (Synchondrose), knochenhaft (Synostose). Art. humeroulnaris ist Diarthrose (Scharniergelenk).
+    </div>
+  </section>
+
+  <!-- Q4 -->
+  <section class="card" data-mc>
+    <div class="badge">4</div>
+    <div class="q">Welche Gelenktypen haben <b>zwei Freiheitsgrade</b>? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Eigelenk</b></label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Sattelgelenk</b></label>
+    <label class="opt"><input type="checkbox"> <b>Scharniergelenk</b></label>
+    <label class="opt"><input type="checkbox"> <b>Rad-/Zapfengelenk</b></label>
+    <label class="opt"><input type="checkbox"> <b>Kugelgelenk</b></label>
+    <div class="explain" hidden>
+      2 DOF: Eigelenk, Sattelgelenk.  
+      Scharnier & Rad/Zapfen: 1 DOF. Kugel: 3 DOF (theoretisch 3 Rot., oft funktionell 3).
+    </div>
+  </section>
+
+  <!-- Q5 -->
+  <section class="card" data-mc>
+    <div class="badge">5</div>
+    <div class="q">Welche Zuordnungen sind korrekt? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Art. humeroulnaris</b> – Scharniergelenk</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Art. atlantoaxialis mediana</b> – Rad/Zapfengelenk</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Art. radiocarpalis</b> – Eigelenk</label>
+    <label class="opt"><input type="checkbox"> <b>Art. carpometacarpalis I</b> – Kugelgelenk</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Hüftgelenk</b> – Nussgelenk (Sonderform des Kugelgelenks)</label>
+    <div class="explain" hidden>
+      CMC I ist ein <b>Sattelgelenk</b>, nicht Kugel. Die übrigen Zuordnungen sind korrekt.
+    </div>
+  </section>
+
+  <!-- Q6 -->
+  <section class="card" data-mc>
+    <div class="badge">6</div>
+    <div class="q"><b>Arthrokinematik</b>: Wie verhalten sich Rollen und Gleiten? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> Bewegt sich ein <b>konvexer</b> Gelenkpartner auf <b>konkaver</b> Pfanne, sind Rollen und Gleiten <b>entgegengesetzt</b> gerichtet.</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Bewegt sich eine <b>konkave</b> Gelenkfläche auf <b>konvexem</b> Partner, sind Rollen und Gleiten <b>gleichgerichtet</b>.</label>
+    <label class="opt"><input type="checkbox"> Rollen und Gleiten sind stets gleichgerichtet – unabhängig von der Geometrie.</label>
+    <div class="explain" hidden>
+      <b>Konvex auf konkav</b>: entgegengesetzt; <b>konkav auf konvex</b>: gleichgerichtet. (Konvex–Konkav-Regel)
+    </div>
+  </section>
+
+  <!-- Q7 -->
+  <section class="card" data-mc>
+    <div class="badge">7</div>
+    <div class="q"><b>Hilfseinrichtungen</b> von Gelenken – korrekt sind: <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Menisken/Disci</b> bestehen überwiegend aus <b>Faserknorpel</b> und verteilen Lasten.</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Das <b>Labrum</b> (Gelenklippe) <b>vergrößert</b> die Pfannentiefe (z.&nbsp;B. Schulter, Hüfte).</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> <b>Bursae</b> liegen <b>außerhalb</b> der Gelenkhöhle, sind synovial ausgekleidet und vermindern Reibung.</label>
+    <label class="opt"><input type="checkbox"> Intraartikuläre Bänder kommen in echten Gelenken nicht vor.</label>
+    <div class="explain" hidden>
+      Menisken/Disci = Faserknorpel; Labrum vertieft Pfanne; Bursae sind extraartikulär. Intraartikuläre Bänder gibt es (z.&nbsp;B. <i>Ligg. cruciata</i> im Knie).
+    </div>
+  </section>
+
+  <!-- Q8 -->
+  <section class="card" data-mc>
+    <div class="badge">8</div>
+    <div class="q"><b>Synovia</b> – welche Aussagen sind richtig? <i>(Mehrfachauswahl)</i></div>
+    <label class="opt"><input type="checkbox" data-correct="true"> Ernährt den <b>avaskulären Gelenkknorpel</b> (Diffusion).</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Enthält u.&nbsp;a. <b>Hyaluronsäure</b>; wirkt schmierend (Boundary/Lubrication).</label>
+    <label class="opt"><input type="checkbox" data-correct="true"> Zeigt <b>thixotropes</b> Verhalten: Viskosität nimmt bei Bewegung ab.</label>
+    <label class="opt"><input type="checkbox"> Wird primär von der <b>Membrana fibrosa</b> gebildet.</label>
+    <div class="explain" hidden>
+      Bildung durch <b>Membrana synovialis</b>; Funktionen: Ernährung Knorpel, Schmierung, Stoßdämpfungseigenschaften (hyaluronsäure-/proteoglykanreich).
+    </div>
+  </section>
+
+  <div class="actions">
+    <button id="checkAll">Alle auswerten</button>
+    <button id="resetAll">Alles zurücksetzen</button>
+    <span id="score" class="result" aria-live="polite"></span>
+  </div>
+
+  <p class="footer">Tipp: Diese Seite auf GitHub Pages hosten und im Forum per Link oder &lt;iframe&gt; einbinden.</p>
+
+<script>
+(function(){
+  const cards = [...document.querySelectorAll('[data-mc]')];
+  function gradeCard(card){
+    const opts = [...card.querySelectorAll('.opt')];
+    const inputs = opts.map(o=>o.querySelector('input'));
+    let wrong=0, missed=0, hit=0, totalCorrect = inputs.filter(i=>i.dataset.correct==="true").length;
+
+    opts.forEach(opt=>{
+      const input = opt.querySelector('input');
+      const isRight = input.dataset.correct === "true";
+      opt.classList.remove('mark','ok','err');
+      if(input.checked && isRight){ hit++; opt.classList.add('mark','ok'); }
+      else if(input.checked && !isRight){ wrong++; opt.classList.add('mark','err'); }
+    });
+    // count missed corrects
+    inputs.forEach(i=>{ if(i.dataset.correct==="true" && !i.checked){ missed++; }});
+    const fullyRight = (wrong===0 && missed===0);
+    const res = card.querySelector('.result') || document.createElement('div');
+    res.className = 'result ' + (fullyRight ? 'ok':'err');
+    res.textContent = fullyRight ? `Richtig ✓ (${hit}/${totalCorrect})` : `Noch nicht ganz: ${hit}/${totalCorrect} korrekt, ${wrong} falsch, ${missed} fehlend.`;
+    if(!res.parentElement){ card.appendChild(res); }
+    const exp = card.querySelector('.explain');
+    if(exp){ exp.hidden = false; }
+    return fullyRight;
+  }
+
+  function resetCard(card){
+    [...card.querySelectorAll('input[type=checkbox],input[type=radio]')].forEach(i=>i.checked=false);
+    [...card.querySelectorAll('.opt')].forEach(o=>o.classList.remove('mark','ok','err'));
+    const res = card.querySelector('.result'); if(res){ res.remove(); }
+    const exp = card.querySelector('.explain'); if(exp){ exp.hidden = true; }
+  }
+
+  document.getElementById('checkAll').addEventListener('click', ()=>{
+    let correct=0;
+    cards.forEach(c=>{ if(gradeCard(c)) correct++; });
+    const score = document.getElementById('score');
+    score.className = 'result ' + (correct===cards.length ? 'ok':'err');
+    score.textContent = `Gesamt: ${correct}/${cards.length} Aufgaben vollständig richtig.`;
+  });
+
+  document.getElementById('resetAll').addEventListener('click', ()=>{
+    cards.forEach(resetCard);
+    const score = document.getElementById('score'); score.textContent=''; score.className='result';
+  });
+})();
+</script>
+</body>
+</html>
